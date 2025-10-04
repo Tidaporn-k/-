@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ตารางการบ้าน</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📚 ตารางการบ้าน</h1>
+
+  <!-- ฟอร์มเพิ่มการบ้าน -->
+  <form id="taskForm">
+    <input type="text" id="subject" placeholder="ชื่อวิชา" required>
+    <input type="text" id="assignment" placeholder="ชื่อการบ้าน" required>
+    <input type="date" id="assignedDate" required>
+    <input type="date" id="dueDate" required>
+    <button type="submit">➕ เพิ่มการบ้าน</button>
+  </form>
+
+  <!-- ตารางแสดงผล -->
+  <table id="taskTable">
+    <thead>
+      <tr>
+        <th>วิชา</th>
+        <th>การบ้าน</th>
+        <th>วันที่สั่ง</th>
+        <th>วันส่ง</th>
+        <th>จัดการ</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
